@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+<title>Smart Garbage Monitoring System</title>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- Leaflet Map CSS -->
+
+<link rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"/>
+
+<!-- Chart.js -->
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+padding:0;
+text-align:center;
+background:linear-gradient(135deg,#4facfe,#00f2fe);
+color:white;
+}
+
+header{
+background:#222;
+padding:15px;
+font-size:24px;
+font-weight:bold;
+}
+
+#map{
+height:450px;
+width:90%;
+margin:auto;
+margin-top:20px;
+border-radius:10px;
+box-shadow:0px 5px 15px rgba(0,0,0,0.3);
+}
+
+.panel{
+margin-top:20px;
+font-size:20px;
+background:white;
+color:black;
+padding:20px;
+border-radius:10px;
+width:300px;
+margin-left:auto;
+margin-right:auto;
+box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+}
+
+.charts{
+width:85%;
+margin:auto;
+margin-top:30px;
+background:white;
+padding:25px;
+border-radius:10px;
+color:black;
+box-shadow:0px 4px 10px rgba(0,0,0,0.3);
+}
+
+canvas{
+max-width:600px;
+margin:auto;
+}
+
+footer{
+margin-top:40px;
+padding:15px;
+background:#222;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+Smart Garbage Monitoring System Dashboard
+</header>
+
+<!-- Map -->
+
+<div id="map"></div>
+
+<!-- Data Panel -->
+
+<div class="panel">
+
+Distance : <span id="distance">0</span> km <br><br>
+
+Fuel Cost : ₹ <span id="fuel">0</span> <br><br>
+
+Carbon Emission : <span id="carbon">0</span> kg CO2
+
+</div>
+
+<!-- Charts -->
+
+<div class="charts">
+
+<h2>Waste Monitoring Analytics</h2>
+
+<br>
+
+<h3>Bin Fill Level</h3>
+
+<canvas id="binChart"></canvas>
+
+<br><br>
+
+<h3>Carbon Emission Analysis</h3>
+
+<canvas id="carbonChart"></canvas>
+
+</div>
+
+<footer>
+
+Smart City Waste Management Project
+
+</footer>
+
+<!-- Leaflet Map JS -->
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+<!-- Project Script -->
+
+<script src="app.js"></script>
+
+</body>
+
+</html>
